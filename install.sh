@@ -8,7 +8,7 @@ set -euo pipefail
 GAME_NAME="oma-lander"
 DISPLAY_NAME="OMA-LANDER"
 COMMENT="Apollo LM lunar landing arcade with Omarchy theme integration"
-REPO_URL="https://git.no-signal.uk/nosignal/oma-lander.git"
+REPO_URL="https://github.com/28allday/oma-lander.git"
 
 INSTALL_DIR="$HOME/.local/share/$GAME_NAME"
 DESKTOP_FILE="$HOME/.local/share/applications/$GAME_NAME.desktop"
@@ -110,7 +110,7 @@ mkdir -p "$HOME/.local/bin"
 cat > "$UNINSTALL_BIN" << 'UNINSTALL'
 #!/bin/bash
 # Uninstall OMA-LANDER
-SCRIPT_URL="https://git.no-signal.uk/nosignal/oma-lander/raw/branch/master/install.sh"
+SCRIPT_URL="https://raw.githubusercontent.com/28allday/oma-lander/master/install.sh"
 curl -sL "$SCRIPT_URL" | bash -s uninstall 2>/dev/null || bash "$HOME/.local/share/oma-lander/install.sh" uninstall 2>/dev/null || {
     rm -f "$HOME/.local/share/applications/oma-lander.desktop"
     rm -rf "$HOME/.local/share/oma-lander"

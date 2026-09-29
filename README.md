@@ -7,7 +7,7 @@ The lander itself is drawn as an Apollo Lunar Module silhouette: wide octagonal 
 ## Install
 
 ```bash
-curl -sL https://git.no-signal.uk/nosignal/oma-lander/raw/branch/master/install.sh | bash
+curl -sL https://raw.githubusercontent.com/28allday/oma-lander/master/install.sh | bash
 ```
 
 ## Uninstall
